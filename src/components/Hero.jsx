@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom';
+import { asset } from '../utils/assets';
 
 export default function Hero() {
   return (
     <header className="hl-hero">
-      <img className="bg" src="/images/highlights/cover-banner.jpg" alt="" />
+      <img className="bg" src={asset('images/highlights/cover-banner.jpg')} alt="" />
       <div className="wrap">
         <div className="breadcrumb">
           <Link to="/#home">rises.AI</Link> &nbsp;/&nbsp; Highlights

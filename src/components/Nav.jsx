@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { asset } from '../utils/assets';
 
 const navItems = [
   { label: 'Home', to: '/#home' },
@@ -24,7 +25,7 @@ export default function Nav() {
         <div className="brand">
           <Link to="/#home" onClick={closeMenu}>
             <span className="ph logo-ph">
-              <img src="/images/image727x841.svg" alt="Rises Analytics" width="100" height="116" />
+              <img src={asset('images/image727x841.svg')} alt="Rises Analytics" width="100" height="116" />
             </span>
           </Link>
         </div>

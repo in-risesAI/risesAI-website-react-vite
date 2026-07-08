@@ -1,10 +1,12 @@
+import { asset } from '../utils/assets';
+
 export default function Footer() {
   return (
     <footer>
       <div className="wrap">
         <div className="addr-block">
           <span className="ph logo-square">
-            <img src="/images/image727x841.svg" alt="Rises" width="142" height="164" />
+            <img src={asset('images/image727x841.svg')} alt="Rises" width="142" height="164" />
           </span>
           <div>
             <strong style={{ color: '#fff' }}>Rises Analytics Solutions Private Limited</strong><br />

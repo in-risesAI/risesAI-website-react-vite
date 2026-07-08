@@ -1,3 +1,5 @@
+import { asset } from '../utils/assets';
+import { Link } from 'react-router-dom';
 
 export default function HomePage() {
   return (
@@ -17,7 +19,7 @@ export default function HomePage() {
           </div>
           {/* <div className="ph">[ Hero illustration — clinician + AI overlay on chest X-ray / mammogram, brand-gradient background ]</div> */}
       	<div className="ph">
-      	<img src="/images/banner2.jpeg" alt="AI Assist" width="444" height="250" />
+      	<img src={asset('images/banner2.jpeg')} alt="AI Assist" width="444" height="250" />
       	</div>	
         </div>
       </header>
@@ -29,13 +31,13 @@ export default function HomePage() {
           <div className="trust-logos">
             {/* <div className="ph">ICMR</div> */}
       		<div className="ph">
-      			<img src="/images/icmr3.png" alt="ICMR Indian Council of Medical Research" width="120" height="50" />
+      			<img src={asset('images/icmr3.png')} alt="ICMR Indian Council of Medical Research" width="120" height="50" />
       		</div>	
       	  
             {/* <div className="ph">NITI Aayog / AIM</div> */}
       	  
       	  	<div className="ph">
-      			<img src="/images/nitiaim3.png" alt="Atal Innovation Mission AIM NITI Aayog" width="120" height="50" />
+      			<img src={asset('images/nitiaim3.png')} alt="Atal Innovation Mission AIM NITI Aayog" width="120" height="50" />
       		</div>
       		
 
@@ -44,22 +46,22 @@ export default function HomePage() {
             {/* <div className="ph">Startup India Top 10 AI</div>  
       	  
       	  	 <div className="ph">
-      			<img src="/images/startupindia3.png" alt="Startup India" width="120" height="50" />
+      			<img src={asset('images/startupindia3.png')} alt="Startup India" width="120" height="50" />
       		</div> */}
       	  
             {/* <div className="ph">AIC-LMCP Foundation</div> */}
       	    <div className="ph">
-      			<img src="/images/iria2.png" alt="IRIA - Indian Radiological And Imaging Association" width="120" height="50" />
+      			<img src={asset('images/iria2.png')} alt="IRIA - Indian Radiological And Imaging Association" width="120" height="50" />
       		</div>
       	  
             {/* <div className="ph">TCS NASSCOM</div> */}
       		<div className="ph">
-      			<img src="/images/nhsrc.png" alt="NHS" width="120" height="50" />
+      			<img src={asset('images/nhsrc.png')} alt="NHS" width="120" height="50" />
       		</div>
       		
       		      {/* <div className="ph">Stop TB Partnership</div> */}
       	  	<div className="ph">
-      			<img src="/images/stopTB3.png" alt="stop TB" width="120" height="50" />
+      			<img src={asset('images/stopTB3.png')} alt="stop TB" width="120" height="50" />
       		</div>
           </div>
         </div>
@@ -108,7 +110,7 @@ export default function HomePage() {
           <div className="line-card">
             <div className="line-visual">
       		  <div className="ph"> 
-      		  <img src="/images/line1.png" alt="Rises TB CXR AI MMU" width="400" height="500" />
+      		  <img src={asset('images/line1.png')} alt="Rises TB CXR AI MMU" width="400" height="500" />
       		  </div>
       	  </div>
             <div>
@@ -149,7 +151,7 @@ export default function HomePage() {
             {/* <div className="line-visual"><div className="ph">[ Photo/illustration — clinician reviewing AI-annotated scan on screen ]</div></div> */}
       	      <div className="line-visual">
       			  <div className="ph"> 
-      			  <img src="/images/dbt3.png" alt="Rises CDS powered by rises.AI for insigts and accuracris of dignostics" width="550" height="660" />
+      			  <img src={asset('images/dbt3.png')} alt="Rises CDS powered by rises.AI for insigts and accuracris of dignostics" width="550" height="660" />
       		  </div>
       	  </div>
       	  
@@ -160,7 +162,7 @@ export default function HomePage() {
              {/* <div className="line-visual"><div className="ph">[ Illustration — research collaboration / lab + hospital network graphic ]</div></div> */}
       	    <div className="line-visual">
       				<div className="ph"> 
-      					<img src="/images/rnd3.png" alt="Rises CDS powered by rises.AI for medical research" width="450" height="660" />
+      					<img src={asset('images/rnd3.png')} alt="Rises CDS powered by rises.AI for medical research" width="450" height="660" />
       				</div>
       		</div>
       		
@@ -200,7 +202,7 @@ export default function HomePage() {
             <div className="prodcard">
               {/* <div className="ph">[ Product screenshot — Rises CDS report UI ]</div> */}
       		<div className="ph" style={{ background: 'var(--green-bg)', borderColor: 'var(--green-border)' }}> 
-      			<img src="/images/cds3.png" alt="Rises CDS report UI" width="200" height="110" />
+      			<img src={asset('images/cds3.png')} alt="Rises CDS report UI" width="200" height="110" />
       		</div>
               <span className="tagpill" style={{ background: 'var(--navy-bg)', color: 'var(--navy)' }}>Clinical Decision Support</span>
               <h4>Rises CDS</h4>
@@ -210,7 +212,7 @@ export default function HomePage() {
       	  <div className="prodcard">
               {/* <div className="ph">[ Product illustration — conversational AI / chat interface ]</div> */}
       		<div className="ph"> 
-      					<img src="/images/genaiguru3.png" alt="Rises CDS powered by rises.AI GenAI Guru" width="200" height="110" />
+      					<img src={asset('images/genaiguru3.png')} alt="Rises CDS powered by rises.AI GenAI Guru" width="200" height="110" />
       		</div>
       		 
               <span className="tagpill" style={{ background: 'var(--magenta-bg)', color: 'var(--magenta)' }}>Conversational AI</span>
@@ -221,7 +223,7 @@ export default function HomePage() {
             <div className="prodcard">
               {/* <div className="ph">[ Product screenshot — chest X-ray with AI bounding boxes ]</div> */}
       				<div className="ph"> 
-      					<img src="/images/thordx3.png" alt="Rises ThorDx" width="200" height="110" />
+      					<img src={asset('images/thordx3.png')} alt="Rises ThorDx" width="200" height="110" />
       				</div>
       		  
               <span className="tagpill" style={{ background: 'var(--teal-bg)', color: 'var(--teal)' }}>Pulmonary & TB</span>
@@ -231,7 +233,7 @@ export default function HomePage() {
             <div className="prodcard">
               {/* <div className="ph" style={{ background: 'var(--pink-bg)', borderColor: 'var(--pink-border)' }}>[ Product screenshot — mammogram with BI-RADS overlay ]</div> */}
       		<div className="ph" style={{ background: 'var(--pink-bg)', borderColor: 'var(--pink-border)' }}> 
-      			<img src="/images/mammo2d.png" alt="Rises mammogram with BI-RADS overlay" width="200" height="110" />
+      			<img src={asset('images/mammo2d.png')} alt="Rises mammogram with BI-RADS overlay" width="200" height="110" />
       		</div>
       		
               <span className="ribbon-badge">◦ Breast Cancer Focus</span>
@@ -260,7 +262,7 @@ export default function HomePage() {
               {/* <div className="ph" style={{ background: 'var(--pink-bg)', borderColor: 'var(--pink-border)' }}>[ Photo — mammography van / women's health screening camp ]</div> */}
       		
       			<div className="ph" style={{ background: 'var(--pink-bg)', borderColor: 'var(--pink-border)' }}>
-      			<img src="/images/mammommu3.png" alt="Rises MammDx MMU" width="500" height="160" />
+      			<img src={asset('images/mammommu3.png')} alt="Rises MammDx MMU" width="500" height="160" />
       		</div>
       		
               <div className="body">
@@ -277,7 +279,7 @@ export default function HomePage() {
             <div className="solcard teal-accent">
               {/* <div className="ph">[ Illustration — occupational/environmental health screening van ]</div> */}
       		<div className="ph"> 
-      			<img src="/images/climate3.png" alt="Rises occupational/environmental health screening" width="500" height="160" />
+      			<img src={asset('images/climate3.png')} alt="Rises occupational/environmental health screening" width="500" height="160" />
       		</div>
       		
               <div className="body">
@@ -295,7 +297,7 @@ export default function HomePage() {
       		<div className="solcard teal-accent">
       			{/* <div className="ph">[ Illustration — occupational/environmental health screening van ]</div> */}
       			<div className="ph"> 
-      				<img src="/images/trauma3.png" alt="Rises Accident and Emmergency" width="500" height="160" />
+      				<img src={asset('images/trauma3.png')} alt="Rises Accident and Emmergency" width="500" height="160" />
       			</div>
       			
       			<div className="body">
@@ -313,7 +315,7 @@ export default function HomePage() {
       		<div className="solcard pink-accent">
       			{/* <div className="ph">[ Illustration —   ]</div> */}
       			<div className="ph"> 
-      				<img src="/images/neuro3.png" alt="Rises NeuroDx and Onco solutions" width="500" height="160" />
+      				<img src={asset('images/neuro3.png')} alt="Rises NeuroDx and Onco solutions" width="500" height="160" />
       			</div>
       			
       			<div className="body">
@@ -382,7 +384,7 @@ export default function HomePage() {
               <h2>Recognised by the institutions that matter</h2>
               <p>NITI Aayog, ICMR, TCS NASSCOM, the Stop TB Partnership, and 25+ more moments from our journey so far — now with the full story, on one page.</p>
             </div>
-            <a className="btn btn-primary" href="/highlights">View all highlights →</a>
+            <Link className="btn btn-primary" to="/highlights">View all highlights →</Link>
           </div>
         </div>
       </section>
@@ -397,20 +399,20 @@ export default function HomePage() {
           <div className="row">
             <div className="ph"> 
       	
-      		<img src="/images/office.jpeg" alt="Rises" width="500" height="300" />
+      		<img src={asset('images/office.jpeg')} alt="Rises" width="500" height="300" />
       	
       	  </div>
             <div>
               <p style={{ color: 'var(--text2)', fontSize: '14.5px' }}>Rises Analytics Solutions Pvt Ltd was founded with the urge to conquer goals that make a meaningful impact on people's lives through the application of innovative technologies — bringing high-tech diagnostics within reach of clinicians and patients everywhere. Incubated at the AIC-LMCP Foundation under the Atal Innovation Mission (NITI Aayog), with further support from IITB SINE and T-Hub Hyderabad.</p>
               <div className="founders">
                 <div className="founder">
-      			<div className="ph"><img src="/images/ad3.png" alt="Ajit Deshpande" width="100" height="100" /></div><h4>Ajit Deshpande</h4><span>Founder & CEO. MCA NIT Raipur, 30 years in software industry, techno management & leadership at HSBC, TCS, Sungard, SAS, Veritas & C-DAC. Was based in California for 5 years.</span></div>
+      			<div className="ph"><img src={asset('images/ad3.png')} alt="Ajit Deshpande" width="100" height="100" /></div><h4>Ajit Deshpande</h4><span>Founder & CEO. MCA NIT Raipur, 30 years in software industry, techno management & leadership at HSBC, TCS, Sungard, SAS, Veritas & C-DAC. Was based in California for 5 years.</span></div>
                 <div className="founder">
-      			<div className="ph"><img src="/images/dn3.png" alt="Narayana Darapaneni PhD" width="100" height="100" /></div><h4>Narayana Darapaneni PhD.</h4><span>Co-Founder & Chief Data Scientist, PhD, Paris VI. AI Specialist, 20 years in software industry - worked for CRL, TCS and startups. Research publications & academics. </span></div>
+      			<div className="ph"><img src={asset('images/dn3.png')} alt="Narayana Darapaneni PhD" width="100" height="100" /></div><h4>Narayana Darapaneni PhD.</h4><span>Co-Founder & Chief Data Scientist, PhD, Paris VI. AI Specialist, 20 years in software industry - worked for CRL, TCS and startups. Research publications & academics. </span></div>
       		  <div className="founder">
-      			<div className="ph"><img src="/images/ke3.png" alt="Kieran Ebbs" width="100" height="100" /></div><h4>Kieran Ebbs</h4><span>CRO, Based in London, UK. Strong tech background with entrepreneurial skills, ex CIO Banks in UK, tech leadership in USA </span></div>
+      			<div className="ph"><img src={asset('images/ke3.png')} alt="Kieran Ebbs" width="100" height="100" /></div><h4>Kieran Ebbs</h4><span>CRO, Based in London, UK. Strong tech background with entrepreneurial skills, ex CIO Banks in UK, tech leadership in USA </span></div>
                 <div className="founder">
-      			<div className="ph"><img src="/images/gd3.png" alt="Gouri Deshpande" width="100" height="100" /></div><h4>Gouri Deshpande</h4><span>Co-Founder & Director, BS MS Biology . women entrepreneur, Handling proposals, communication  new connects & business relations. </span></div>
+      			<div className="ph"><img src={asset('images/gd3.png')} alt="Gouri Deshpande" width="100" height="100" /></div><h4>Gouri Deshpande</h4><span>Co-Founder & Director, BS MS Biology . women entrepreneur, Handling proposals, communication  new connects & business relations. </span></div>
               </div>
             </div>
           </div>
